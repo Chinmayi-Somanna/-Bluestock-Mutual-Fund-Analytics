@@ -1,0 +1,28 @@
+BLUESTOCK DATA QUALITY REPORT
+Total Funds: 40
+Total NAV Records: 46000
+
+FUND_HOUSE:
+<StringArray>
+[         'SBI Mutual Fund',         'HDFC Mutual Fund',
+      'ICICI Prudential MF',          'Nippon India MF',
+        'Kotak Mahindra MF',         'Axis Mutual Fund',
+ 'Aditya Birla Sun Life MF',          'UTI Mutual Fund',
+           'Mirae Asset MF',          'DSP Mutual Fund']
+Length: 10, dtype: str
+
+CATEGORY:
+<StringArray>
+['Equity', 'Debt']
+Length: 2, dtype: str
+
+SUB_CATEGORY:
+<StringArray>
+[      'Large Cap',       'Small Cap',            'Gilt',         'Mid Cap',
+  'Short Duration',           'Value',          'Liquid',       'Index/ETF',
+       'Flexi Cap',           'Index', 'Large & Mid Cap',            'ELSS']
+Length: 12, dtype: str
+
+Missing Fund Codes: set()
+Unknown NAV Codes: set()
+AMFI Code Validation: PASSED
