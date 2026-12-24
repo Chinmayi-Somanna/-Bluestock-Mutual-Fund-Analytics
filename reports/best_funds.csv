@@ -1,0 +1,3 @@
+amfi_code,annual_return_pct,volatility_pct,sharpe_ratio,sortino_ratio,max_drawdown_pct,cagr_1yr_pct,cagr_3yr_pct,cagr_5yr_pct,scheme_name,category,alpha_pct,beta,return_score,sharpe_score,sortino_score,risk_score,drawdown_score,fund_score
+120507,6.74484404275901,0.49391262595120156,0.4957233929533123,0.7186563955297257,-0.09773140045925555,7.430320855847317,7.392538786263403,,ICICI Pru Liquid Fund - Regular - Growth,Debt,,,27.500000000000004,45.0,42.5,100.0,100.0,55.88
+119551,23.10331546138718,13.741434141879644,1.2082665673727175,1.8401802743304516,-15.012385498645331,60.489297118400344,30.448613060027817,,SBI Bluechip Fund - Regular Plan - Growth,Equity,,,95.0,92.5,92.5,77.5,60.0,86.12
